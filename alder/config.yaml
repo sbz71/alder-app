@@ -1,0 +1,14 @@
+name: Alder
+version: "2026.12.3"
+slug: alder
+description: The Alder home dashboard, for wall displays and phones
+image: ghcr.io/sbz71/alder
+arch:
+  - amd64
+  - aarch64
+ports:
+  8080/tcp: 8080
+backup_pre: node /home-assistant/backup.mjs before
+backup_post: node /home-assistant/backup.mjs after
+backup_exclude:
+  - "*/backup-running"
