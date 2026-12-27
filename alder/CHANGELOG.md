@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.34
+
+- Alder now has access to Home Assistant, to find the devices that admins can add in the iPhone app. It only reads, and changes nothing there.
+- Admins can now set up their home's own rooms and devices in the iPhone app. Alder finds the devices and suggests rooms for them. You need the latest version of the app.
+- Alder only reads which devices you have and how they are. It can't control them yet, and walls don't show them yet.
+
 ## 2026.12.30
 
 - You can now send an invite to someone who isn't at your home. They join in the iPhone app after you enter the number that their phone shows. Both of you need the latest version of the app.
