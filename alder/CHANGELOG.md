@@ -1,0 +1,59 @@
+# Changelog
+
+## 2026.12.25
+
+- For each person, you can now choose which rooms they see in the iPhone app. Lights, shades and scenes each have their own switch.
+- After this update, everyone except admins has no rooms, and lights, shades and scenes are off for them. Open each person in the app and choose again.
+- For now, only the permission for wall displays has an effect. The others start working once Alder controls your home.
+- Home Assistant now shows what changed in each Alder update.
+- Security improvements.
+
+## 2026.12.22
+
+- The iPhone app can work away from home, once you set that up. Walls and the dashboard still work only at home.
+- Setup codes and invites can only be used at home.
+- After a password reset, you no longer have to wait because of earlier wrong tries.
+- Open Alder on your walls with the IP address of your Home Assistant machine. A name may not work.
+- Security improvements.
+
+## 2026.12.20
+
+- Choose a username and password in the iPhone app to become Alder's admin. This signs out every other phone.
+- Invite other people, choose what each of them may do, and see or remove their phones. For now, only the permission for wall displays has an effect. The others start working once Alder controls your home.
+- Add another phone with a code from a signed-in phone, or sign in with your password and approve it on a signed-in phone.
+- If you forget your password, an admin can give you a code to reset it. You can also get one by email, once an admin sets that up.
+- Walls don't need a sign-in, and keep their names and settings.
+- To go back to an earlier version, restore the backup from before this update.
+
+## 2026.12.18
+
+- Rain, snow, sun, clouds, fog, storms, wind and clear nights now move behind the cards and on Glance. They follow sample weather until Alder is connected to your Home Assistant devices.
+- The animations stop after 2 minutes on the dashboard and 10 minutes on Glance. You can change both times in the iPhone app, or keep the animations on.
+
+## 2026.12.16
+
+- Security improvements for the iPhone app. A phone that was already connected needs a new code once. Any other phone is removed, and you can add it again from the first one.
+- Display names and settings stay as they were.
+- To go back to an earlier version, restore the backup from before this update.
+
+## 2026.12.13
+
+- Fixed: a wall that reloaded while the internet was down could stay blank.
+
+## 2026.12.11
+
+- Change wall settings from the iPhone app, for one display or all of them: when Glance appears and what it shows, the background photos and how often they change, and how see-through the cards are.
+
+## 2026.12.9
+
+- Connect the iPhone app to Alder with a setup code, and manage your wall displays from it.
+- A wall now tells you when another screen already uses its name.
+- Walls reload by themselves after every update.
+
+## 2026.12.7
+
+- A new wall display asks which room it's in before it shows the dashboard.
+
+## 2026.12.3
+
+- The first version of Alder that installs and updates in Home Assistant.
