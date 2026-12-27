@@ -1,5 +1,5 @@
 name: Alder
-version: "2026.12.34"
+version: "2026.12.40"
 slug: alder
 description: The Alder home dashboard, for wall displays and phones
 image: ghcr.io/sbz71/alder
@@ -14,3 +14,4 @@ backup_pre: node /home-assistant/backup.mjs before
 backup_post: node /home-assistant/backup.mjs after
 backup_exclude:
   - "*/backup-running"
+  - "*/unifi-key*"

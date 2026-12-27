@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.40
+
+- Admins can now connect UniFi in the iPhone app, under Settings. Alder then listens for smoke, CO and leak alarms from your UniFi detectors. It only reads. You need the latest version of the app.
+- Admins can now change the words and colors of the emergency alerts in the latest version of the iPhone app, under Settings. This is only preparation: walls don't show alerts yet, and a test from the app doesn't appear on them.
+- Don't rely on Alder for these alarms yet. Neither the walls nor the iPhone app show them. Keep UniFi's own notifications on.
+- Open your walls with Alder's IP address or the name it has on your home network. A wall opened with another name says that it can't show alarms.
+
 ## 2026.12.34
 
 - Alder now has access to Home Assistant, to find the devices that admins can add in the iPhone app. It only reads, and changes nothing there.
