@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.46
+
+- Walls can now show your own rooms and devices, as they really are. In the iPhone app, an admin turns off Demo data for one display or all of them. Displays with Demo data on stay as they are.
+- Before a wall shows your home, it shows a code. An admin enters that code in the iPhone app and gives the wall its name and room. Each wall needs this only once, and stays approved after restarts and updates. This keeps other devices on your network from seeing your home. An admin can remove the approval. You need the latest version of the app.
+- Open your walls with Alder's IP address or the name it has on your home network. A wall opened with another name doesn't show your home.
+- Alder only shows your devices. It can't control them yet.
+- If you go back to an older version, every wall shows the demo home again, also where Demo data is off. Its locks and lights aren't yours. Your rooms, devices and choices are kept, and come back when you update again.
+
 ## 2026.12.40
 
 - Admins can now connect UniFi in the iPhone app, under Settings. Alder then listens for smoke, CO and leak alarms from your UniFi detectors. It only reads. You need the latest version of the app.
