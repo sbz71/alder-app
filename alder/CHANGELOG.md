@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.30
+
+- You can now send an invite to someone who isn't at your home. They join in the iPhone app after you enter the number that their phone shows. Both of you need the latest version of the app.
+
 ## 2026.12.25
 
 - For each person, you can now choose which rooms they see in the iPhone app. Lights, shades and scenes each have their own switch.
