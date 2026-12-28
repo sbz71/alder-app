@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.73
+
+- On Rooms, a light that is on in a room now shows by a soft warm glow on that room's icon. A room with no icon shows nothing extra. Nothing extra shows when the lights are off.
+- If Alder has lost the connection to your detectors, the next version of the iPhone app will say so before you clear an alert. Alder then can't check whether the alarm is still active.
+
 ## 2026.12.69
 
 - With demo data off, the iPhone app can show your real rooms and devices, at home and away. Each person sees only the rooms you allow, and smoke, carbon monoxide and leak alerts still reach everyone. Nothing can be controlled from the phone yet. Run the latest app from Xcode.
