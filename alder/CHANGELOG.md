@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.50
+
+- After this update, every wall shows only a code until an admin approves it. Each wall needs this only once. Walls that you already approved stay approved.
+- To approve a wall, enter its code in the iPhone app under Settings, then choose the wall's name and room there. Walls no longer ask you to pick a room. You need the latest version of the app.
+- An approved wall now shows your own home from the start. Until you add rooms and devices, it shows a greeting, the time and the date.
+- An admin can always turn Demo data on or off in the iPhone app. If you turned it on yourself, it stays on for approved walls.
+- If you go back to an older version, walls can show the demo home again. Approvals are kept, and count again when you update.
+
 ## 2026.12.46
 
 - Walls can now show your own rooms and devices, as they really are. In the iPhone app, an admin turns off Demo data for one display or all of them. Displays with Demo data on stay as they are.
