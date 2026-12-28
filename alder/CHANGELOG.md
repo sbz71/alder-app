@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.57
+
+- Smoke, carbon monoxide and water leak alarms from your UniFi detectors now fill every wall, with what it is, where, and what to do. Hold the button on a wall that an admin has approved to close it on all walls. A wall that isn't approved closes only its own.
+- If smoke or carbon monoxide goes on, the alert comes back after 10 minutes.
+- Walls also say when Alder isn't watching your detectors, and show the tests you send from the iPhone app.
+- Alder is an extra. Rely on your detectors' own siren, and keep UniFi's notifications on.
+- After an update, walls now move to the new version by themselves. Before, a wall that was opened or restarted around the time of an update could stay on the old page.
+- On Rooms, the room buttons no longer stretch across the screen. Short names get buttons of the same size, and longer names get wider ones. If they don't all fit, swipe sideways to see the rest.
+
 ## 2026.12.50
 
 - After this update, every wall shows only a code until an admin approves it. Each wall needs this only once. Walls that you already approved stay approved.
