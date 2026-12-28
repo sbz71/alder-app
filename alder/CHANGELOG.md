@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.69
+
+- With demo data off, the iPhone app can show your real rooms and devices, at home and away. Each person sees only the rooms you allow, and smoke, carbon monoxide and leak alerts still reach everyone. Nothing can be controlled from the phone yet. Run the latest app from Xcode.
+
 ## 2026.12.66
 
 - An admin can clear a smoke or carbon monoxide alert from every wall in the iPhone app when Alder can't tell whether it is over. Run the latest app from Xcode, and check for smoke or carbon monoxide first. A water leak can't be cleared this way. If the detector reports it again, or a new alarm starts, it fills the walls as usual.
