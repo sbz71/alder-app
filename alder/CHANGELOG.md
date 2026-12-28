@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.62
+
+- On Rooms, the room buttons now show an icon beside the name. Alder picks one that fits the name, such as a car for Garage. Rooms you already have get theirs right after the update. A name that fits none has no icon.
+- An admin will be able to choose another icon, or none, in the next version of the iPhone app. Alder never changes that choice, not even after you rename the room.
+- If a wall can't draw the normal emergency alert, it shows a plain one instead. When you hold the button on that one, a new minute on the clock no longer interrupts you. Before, you sometimes had to hold it again.
+
 ## 2026.12.57
 
 - Smoke, carbon monoxide and water leak alarms from your UniFi detectors now fill every wall, with what it is, where, and what to do. Hold the button on a wall that an admin has approved to close it on all walls. A wall that isn't approved closes only its own.
