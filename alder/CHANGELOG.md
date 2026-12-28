@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.66
+
+- An admin can clear a smoke or carbon monoxide alert from every wall in the iPhone app when Alder can't tell whether it is over. Run the latest app from Xcode, and check for smoke or carbon monoxide first. A water leak can't be cleared this way. If the detector reports it again, or a new alarm starts, it fills the walls as usual.
+
 ## 2026.12.62
 
 - On Rooms, the room buttons now show an icon beside the name. Alder picks one that fits the name, such as a car for Garage. Rooms you already have get theirs right after the update. A name that fits none has no icon.
