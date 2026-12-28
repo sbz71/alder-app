@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.79
+
+- A short tap can no longer dismiss an emergency alert when a tablet freezes for a moment. You still hold the button for 2 seconds.
+
 ## 2026.12.76
 
 - In the iPhone app, you can now control lights, shades and the thermostat, at home and away. Each person can control only what you allow, in the rooms they see. Walls still only show. You need the latest version of the app.
