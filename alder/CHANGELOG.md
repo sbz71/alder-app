@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.82
+
+- If a detector reports a cleared smoke or carbon monoxide alarm as going on again, the alert now comes back in a few rare cases where it could stay hidden.
+
 ## 2026.12.79
 
 - A short tap can no longer dismiss an emergency alert when a tablet freezes for a moment. You still hold the button for 2 seconds.
