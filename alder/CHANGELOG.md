@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.76
+
+- In the iPhone app, you can now control lights, shades and the thermostat, at home and away. Each person can control only what you allow, in the rooms they see. Walls still only show. You need the latest version of the app.
+
 ## 2026.12.73
 
 - On Rooms, a light that is on in a room now shows by a soft warm glow on that room's icon. A room with no icon shows nothing extra. Nothing extra shows when the lights are off.
