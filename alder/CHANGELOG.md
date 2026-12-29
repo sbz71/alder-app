@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.101
+
+- In the iPhone app, people you allow can arm the alarm at home and away, and disarm it at home with their own PIN. Away from home they can see and arm, but not disarm. Wall displays still only show the alarm.
+
 ## 2026.12.98
 
 - In the iPhone app, you can choose the color of the selected room and of the other rooms. Every wall and the phone use those colors. Until you change them, the selected room stays light and the others stay dark.
