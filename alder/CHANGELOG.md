@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.109
+
+- On Home, a clear hour at night now shows a moon in the forecast, and a clear hour in the day still shows a sun. Walls and the iPhone app both do this.
+- In the iPhone app, you add alarm panels and then choose their modes, the same way you add rooms and devices. Which panels a wall shows is on that wall's own page. Walls and the iPhone app show only those panels. A mode that isn't on a panel stays in Settings until you add it. Until a panel is set up, they show nothing about the alarm.
+- In the iPhone app, arming the alarm asks for your PIN, the same as disarming at home. An admin sets, on each alarm panel, whether arming and disarming ask for a PIN. Both start on. Away from home you still cannot disarm.
+- The house log now calls it the security alarm.
+- If you try to arm or disarm before you have an alarm PIN, the phone now says to set one in Your account.
+
 ## 2026.12.101
 
 - In the iPhone app, people you allow can arm the alarm at home and away, and disarm it at home with their own PIN. Away from home they can see and arm, but not disarm. Wall displays still only show the alarm.
