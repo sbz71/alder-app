@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.112
+
+- In the iPhone app, an admin can allow an armed alarm to be disarmed while away. Each person has alarm actions for arming, disarming, and whether they can do those while away. Disarming while away asks for Face ID after the PIN. Until that setting is on, disarming stays at home. Walls still only show the alarm.
+
 ## 2026.12.109
 
 - On Home, a clear hour at night now shows a moon in the forecast, and a clear hour in the day still shows a sun. Walls and the iPhone app both do this.
