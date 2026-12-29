@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.85
+
+- Once the alarm system is connected, approved wall displays show on Security each alarm mode by the name it has in the alarm system, whether it is armed, and its recent changes. The displays only show it, so arm and disarm where you do today.
+
 ## 2026.12.82
 
 - If a detector reports a cleared smoke or carbon monoxide alarm as going on again, the alert now comes back in a few rare cases where it could stay hidden.
