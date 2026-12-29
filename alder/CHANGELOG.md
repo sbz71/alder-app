@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.98
+
+- In the iPhone app, you can choose the color of the selected room and of the other rooms. Every wall and the phone use those colors. Until you change them, the selected room stays light and the others stay dark.
+- On Security, the walls and the iPhone app show the alarm as one panel, with a large state and a shield. An admin puts each mode on a panel, such as House or Gym, and picks which panels each wall shows. A mode that isn't on a panel shows on its own. They still only show it, so arm and disarm where you do today.
+
 ## 2026.12.94
 
 - In the iPhone app, Demo data is a choice for this phone only. Changing it no longer changes the wall displays or other phones. Wall displays keep their own Demo data setting.
