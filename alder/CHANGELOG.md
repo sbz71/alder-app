@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.88
+
+- In the iPhone app, people you allow can see whether the alarm is armed, at home and away. They still arm and disarm where you do today. New people start without this.
+
 ## 2026.12.85
 
 - Once the alarm system is connected, approved wall displays show on Security each alarm mode by the name it has in the alarm system, whether it is armed, and its recent changes. The displays only show it, so arm and disarm where you do today.
