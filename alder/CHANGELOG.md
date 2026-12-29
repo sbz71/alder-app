@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.94
+
+- In the iPhone app, Demo data is a choice for this phone only. Changing it no longer changes the wall displays or other phones. Wall displays keep their own Demo data setting.
+
 ## 2026.12.91
 
 - In the iPhone app, a person's permissions no longer include rooms for the sample house. Room choices are only for your home. Everyone sees the sample house.
