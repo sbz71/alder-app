@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.91
+
+- In the iPhone app, a person's permissions no longer include rooms for the sample house. Room choices are only for your home. Everyone sees the sample house.
+
 ## 2026.12.88
 
 - In the iPhone app, people you allow can see whether the alarm is armed, at home and away. They still arm and disarm where you do today. New people start without this.
