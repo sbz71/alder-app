@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.120
+
+- A wall that is not set up says Ready to setup, with its QR code and approval code. In the iPhone app, wall images come from a library you can change. Glance can use those images or Photo Frame. Display setup chooses the image on the setup screen. Change with the season is now called Seasonal.
+
 ## 2026.12.116
 
 - Screens now say the system, the app, or the dashboard instead of the product name. Extra helper sentences that only restated a control are gone.
