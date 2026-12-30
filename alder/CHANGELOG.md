@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.128
+
+- In the iPhone app, Default display settings groups Glance, Dashboard, Image library, Rooms, and House. Background images are called Wallpaper.
+- The app is now named Alder Home. Walls with demo data show that name too.
+- On Security, alarm buttons and alarm history use the type set on each mode, such as Away or Night, instead of the name from the alarm system.
+- In the iPhone app, an admin can add sensors from the alarm system to a room, the same way lights are added. One sensor is added once and shows every reading it has, including light level. Smoke, carbon monoxide and leak alerts still show on every wall, and door, window and garage openings still show on Security. Find devices says where a device comes from only for an admin who can manage connections.
+- On Security, while a panel is arming, a quiet outline sits behind the countdown ring, and the line under Arming says when the alarm will arm.
+
 ## 2026.12.120
 
 - A wall that is not set up says Ready to setup, with its QR code and approval code. In the iPhone app, wall images come from a library you can change. Glance can use those images or Photo Frame. Display setup chooses the image on the setup screen. Change with the season is now called Seasonal.

@@ -1,7 +1,7 @@
-name: Alder
-version: "2026.12.120"
+name: Alder Home
+version: "2026.12.128"
 slug: alder
-description: The Alder home dashboard, for wall displays and phones
+description: The Alder Home dashboard, for wall displays and phones
 image: ghcr.io/sbz71/alder
 arch:
   - amd64
