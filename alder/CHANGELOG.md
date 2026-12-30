@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.116
+
+- Screens now say the system, the app, or the dashboard instead of the product name. Extra helper sentences that only restated a control are gone.
+- On Security, an armed panel says how it is armed, such as Armed Away, and since when. An armed panel is green, with white status text and a white shield in the ring. While the alarm is arming, the status and the countdown ring are amber.
+- In the iPhone app, an admin sets each alarm mode as Away, Home, Night, or another type, and can add or remove those types. A mode's page can take it off its panel. Alarm buttons stay easy to see, including on the green armed panel.
+
 ## 2026.12.112
 
 - In the iPhone app, an admin can allow an armed alarm to be disarmed while away. Each person has alarm actions for arming, disarming, and whether they can do those while away. Disarming while away asks for Face ID after the PIN. Until that setting is on, disarming stays at home. Walls still only show the alarm.
