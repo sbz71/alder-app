@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.131
+
+- An invite link carries the house address, so opening it does not ask for the server. A new person still chooses a username and password and names the phone, and an admin still approves them.
+- In the iPhone app, a new person names their phone when they choose a username and password, including after scanning an invite. The phone is no longer left named iPhone.
+
 ## 2026.12.128
 
 - In the iPhone app, Default display settings groups Glance, Dashboard, Image library, Rooms, and House. Background images are called Wallpaper.
