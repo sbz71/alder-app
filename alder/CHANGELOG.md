@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.151
+
+- In the iPhone app, an admin can add or replace the Apple push key for phone notifications. The key stays on the house and is not shown again.
+- Room sensors show only the readings that sensor has. A sensor that cannot detect motion no longer shows Clear.
+- In the iPhone app, Critical alerts can make smoke, carbon monoxide, a leak, and the security alarm sound even when the phone is silent or a Focus is on. Until Apple allows that, the setting says it isn’t available yet.
+
 ## 2026.12.146
 
 - The iPhone app can tell you when a phone or a person is waiting to be let in, when a wall display needs setting up, and when smoke, carbon monoxide, a leak, or the security alarm needs you.
