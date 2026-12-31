@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.160
+
+- In the iPhone app, an admin can choose which management jobs each person may do. The person's page has a Manage row.
+
 ## 2026.12.157
 
 - Screens, emails, and messages now say Alder again, instead of the system or the app.
