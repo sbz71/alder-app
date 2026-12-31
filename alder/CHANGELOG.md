@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.135
+
+- Room sensors show temperature, humidity and light level when those readings are there. Those readings sit under the sensor name so the row stays easy to read.
+- In the iPhone app, Glance has Change every, the same choices as Dashboard. Glance wallpaper then changes on that time. Dashboard keeps its own Change every.
+
 ## 2026.12.131
 
 - An invite link carries the house address, so opening it does not ask for the server. A new person still chooses a username and password and names the phone, and an admin still approves them.
