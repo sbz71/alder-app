@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.138
+
+- In the iPhone app, Glance has Glance widgets, Other rooms is now Non selected rooms, and each display setting has a short line that says what it does.
+
 ## 2026.12.135
 
 - Room sensors show temperature, humidity and light level when those readings are there. Those readings sit under the sensor name so the row stays easy to read.
