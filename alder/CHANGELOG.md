@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.146
+
+- The iPhone app can tell you when a phone or a person is waiting to be let in, when a wall display needs setting up, and when smoke, carbon monoxide, a leak, or the security alarm needs you.
+- Emails for a forgotten password, a new email address, and an email test now look like the rest of the house and say they are from Alder. An admin can change them in the iPhone app.
+- In the iPhone app, an admin can choose which sensors show on Security. Walls follow the same list. Leak sensors and Dry no longer appear on Security.
+- In the iPhone app, a person gives an email when they choose a username and password, and can add or change it later in Your account.
+- Room sensors show temperature, humidity and light when those readings are there. A sensor that measures several things keeps its name and every reading on one row. Each reading has its own icon, close to the value and unit, such as Clear, Dry, 72.1°, 38% and 120 lx.
+
 ## 2026.12.138
 
 - In the iPhone app, Glance has Glance widgets, Other rooms is now Non selected rooms, and each display setting has a short line that says what it does.
