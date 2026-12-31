@@ -1,5 +1,5 @@
 name: Alder Home
-version: "2026.12.151"
+version: "2026.12.157"
 slug: alder
 description: The Alder Home dashboard, for wall displays and phones
 image: ghcr.io/sbz71/alder

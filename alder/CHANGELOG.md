@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.157
+
+- Screens, emails, and messages now say Alder again, instead of the system or the app.
+- In the iPhone app, a person can turn each kind of Alder notification on or off for that phone.
+- In the iPhone app, each kind of Alder notification can be a critical alert for that phone. Smoke, carbon monoxide, a leak, and the security alarm start as critical alerts.
+- Alder keeps each phone’s critical-alert choice for each kind of notification. It sends a critical alert only after Critical alerts are allowed on that phone.
+
 ## 2026.12.151
 
 - In the iPhone app, an admin can add or replace the Apple push key for phone notifications. The key stays on the house and is not shown again.
