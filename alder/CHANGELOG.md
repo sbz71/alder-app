@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.170
+
+- In the iPhone app, an admin can choose how many digits the alarm PIN uses for everyone. It still starts at 4.
+
 ## 2027.1.167
 
 - In the iPhone app, an admin can choose how long another phone has to approve a password sign-in. It still starts at 5 minutes.
