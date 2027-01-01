@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.167
+
+- In the iPhone app, an admin can choose how long another phone has to approve a password sign-in. It still starts at 5 minutes.
+
 ## 2027.1.163
 
 - A phone can scan a setup code when it is not on the home Wi-Fi. It tries the home address first, then the address used away from home.
