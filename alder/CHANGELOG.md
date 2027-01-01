@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.173
+
+- When an admin changes the alarm PIN length, each person who arms or disarms sets a new PIN of that length.
+
 ## 2027.1.170
 
 - In the iPhone app, an admin can choose how many digits the alarm PIN uses for everyone. It still starts at 4.
