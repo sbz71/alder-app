@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.163
+
+- A phone can scan a setup code when it is not on the home Wi-Fi. It tries the home address first, then the address used away from home.
+
 ## 2026.12.160
 
 - In the iPhone app, an admin can choose which management jobs each person may do. The person's page has a Manage row.
