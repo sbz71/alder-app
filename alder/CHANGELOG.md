@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.176
+
+- On Security, when the alarm has gone off, the panel turns red and only its background fades. Alarm and the other items stay still. While a panel is arming, Arming fades.
+
 ## 2027.1.173
 
 - When an admin changes the alarm PIN length, each person who arms or disarms sets a new PIN of that length.
