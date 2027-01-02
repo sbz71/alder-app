@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.186
+
+- On Security, alarm history says the mode with while set to, such as Gym armed while set to Away or Gym started an entry countdown while set to Away.
+
 ## 2027.1.183
 
 - When you add a device that has more than one sensor, the list names those sensors, and you can choose which ones to add.
