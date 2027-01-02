@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027.1.194
+
+- A person can have a last name. The iPhone app shows both names.
+- Filled buttons are a darker gray with light text and no border, and buttons that are off are easier to read.
+
 ## 2027.1.189
 
 - On a device with more than one sensor, the phone lists the sensors that were added. You can remove one or add another. You can show them as one row, or each on its own row. Each separate row uses a short name, such as Temperature.
