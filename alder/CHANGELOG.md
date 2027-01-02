@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.189
+
+- On a device with more than one sensor, the phone lists the sensors that were added. You can remove one or add another. You can show them as one row, or each on its own row. Each separate row uses a short name, such as Temperature.
+
 ## 2027.1.186
 
 - On Security, alarm history says the mode with while set to, such as Gym armed while set to Away or Gym started an entry countdown while set to Away.
