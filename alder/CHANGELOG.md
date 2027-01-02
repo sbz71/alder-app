@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027.1.206
+
+- Color lights can use a color wheel or hue and saturation sliders. A display starts on the wheel, and you can change that on the color dialog. A light that only sets hue still uses a hue control. Done stays at the bottom of the light dialog.
+- Light brightness, white, hue, saturation, and shade sliders have a round handle that is easier to see and grab.
+
 ## 2027.1.202
 
 - An admin can see who armed or disarmed the security alarm, on Security alarm log, such as Sam armed House while set to Away or Sam disarmed House, and when. Alarm history on Security still has no names.
