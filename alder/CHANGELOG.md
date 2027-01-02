@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.202
+
+- An admin can see who armed or disarmed the security alarm, on Security alarm log, such as Sam armed House while set to Away or Sam disarmed House, and when. Alarm history on Security still has no names.
+
 ## 2027.1.198
 
 - Displays now use an encrypted address. An unapproved Display shows Ready to setup and the code. The old address no longer opens the dashboard.
