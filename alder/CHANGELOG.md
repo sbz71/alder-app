@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.180
+
+- On Security, a triggered alarm still shows the mode, and now says when it was triggered, such as Away, Triggered at 11:42 PM. Alarm history says what changed, such as Gym armed Away or Gym disarmed, and a trigger says Triggered. An arm or disarm done in the alarm system’s own app shows a small icon. The time stays on each line. The panel no longer says to disarm, or to arm and disarm, in the alarm system’s own app.
+
 ## 2027.1.176
 
 - On Security, when the alarm has gone off, the panel turns red and only its background fades. Alarm and the other items stay still. While a panel is arming, Arming fades.

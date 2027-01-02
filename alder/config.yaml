@@ -1,5 +1,5 @@
 name: Alder Home
-version: "2027.1.176"
+version: "2027.1.180"
 slug: alder
 description: The Alder Home dashboard, for wall displays and phones
 image: ghcr.io/sbz71/alder
@@ -9,6 +9,7 @@ arch:
 ports:
   8080/tcp: 8080
   8543/tcp: 8543
+  8443/tcp: 8443
 homeassistant_api: true
 backup_pre: node /home-assistant/backup.mjs before
 backup_post: node /home-assistant/backup.mjs after
