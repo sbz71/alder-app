@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027.1.198
+
+- Displays now use an encrypted address. An unapproved Display shows Ready to setup and the code. The old address no longer opens the dashboard.
+
 ## 2027.1.194
 
 - A person can have a last name. The iPhone app shows both names.
